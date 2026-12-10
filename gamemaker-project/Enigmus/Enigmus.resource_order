@@ -1,0 +1,27 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Resources","order":1,"path":"folders/Resources.yy",},
+    {"name":"Fonts","order":5,"path":"folders/Resources/Fonts.yy",},
+    {"name":"Objects","order":2,"path":"folders/Resources/Objects.yy",},
+    {"name":"Misc","order":3,"path":"folders/Resources/Objects/Misc.yy",},
+    {"name":"Rooms","order":1,"path":"folders/Resources/Rooms.yy",},
+    {"name":"Scripts","order":6,"path":"folders/Resources/Scripts.yy",},
+    {"name":"Sounds","order":7,"path":"folders/Resources/Sounds.yy",},
+    {"name":"Sprites","order":3,"path":"folders/Resources/Sprites.yy",},
+    {"name":"Emotions","order":1,"path":"folders/Resources/Sprites/Emotions.yy",},
+    {"name":"Monster","order":2,"path":"folders/Resources/Sprites/Monster.yy",},
+    {"name":"Room","order":3,"path":"folders/Resources/Sprites/Room.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Info","order":1,"path":"notes/Info/Info.yy",},
+    {"name":"obj_playing","order":1,"path":"objects/obj_playing/obj_playing.yy",},
+    {"name":"obj_title_screen","order":2,"path":"objects/obj_title_screen/obj_title_screen.yy",},
+    {"name":"snd_chose","order":1,"path":"sounds/snd_chose/snd_chose.yy",},
+    {"name":"spr_hearts","order":1,"path":"sprites/spr_hearts/spr_hearts.yy",},
+    {"name":"spr_monster_grid_sideways","order":3,"path":"sprites/spr_monster_grid_sideways/spr_monster_grid_sideways.yy",},
+    {"name":"spr_monster_grid","order":1,"path":"sprites/spr_monster_grid/spr_monster_grid.yy",},
+    {"name":"spr_monster_handles","order":2,"path":"sprites/spr_monster_handles/spr_monster_handles.yy",},
+    {"name":"spr_pellets_real","order":2,"path":"sprites/spr_pellets_real/spr_pellets_real.yy",},
+    {"name":"spr_slot_hidden","order":4,"path":"sprites/spr_slot_hidden/spr_slot_hidden.yy",},
+  ],
+}
