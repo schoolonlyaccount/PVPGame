@@ -4,6 +4,7 @@ As a software engineer, I am working to expand my understanding of how computers
 
 I developed a player-versus-player (PvP) game using the GameMaker engine. The objective is to collect all of your pellets before the opposing player each round in order to damage them. The last player remaining alive wins the game. Each player moves around on a grid, where pellets are randomly placed at the beginning of each round. The number of pellets players must collect increases based on the current round. Both players receive the same randomized pellet layout each round to ensure that the game remains fair and is not dependent on random chance. Players can also customize their characters before starting a game, although these customizations are purely visual and do not affect gameplay. The game demonstrates several fundamental aspects of game development, including displaying graphics, accepting keyboard input from players, moving objects, and implementing sound effects.
 
+## Controls:
 The game supports two players using the same keyboard:
 * Player 1: Uses the WASD keys to move.
 * Player 2: Uses the arrow keys to move.
