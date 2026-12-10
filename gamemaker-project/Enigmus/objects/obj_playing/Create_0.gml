@@ -63,8 +63,8 @@ initalize_round = function()
 	the_grid[1] = variable_clone(_the_main_grid);
 	
 	// Increase round
-	the_round += 2;
-	the_round = clamp(the_round, 1, 21);
+	the_round += 3;
+	the_round = clamp(the_round, 1, 25);
 };
 
 // Method that goes back to the title screen

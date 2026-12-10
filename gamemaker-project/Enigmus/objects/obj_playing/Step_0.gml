@@ -22,21 +22,20 @@ if (keyboard_check_pressed(_button))
 
 switch (current_state)
 {
-	case PLAY_STATE.VIEW_OBJECTIVE:
+	case PLAY_STATE.VIEW_OBJECTIVE:		
+		// Drain blackground alpha
+		if (do_blackground_drain)
+		{
+			blackground_alpha -= 0.02;
+		}
 		// Wait for correct input
-		if (keyboard_check_pressed(vk_space))
+		else if (keyboard_check_pressed(vk_space))
 		{
 			// Play sound
 			audio_play_sound(snd_chose, 1 ,false);
 			
 			// Start lowering the alpha on the blackground
 			do_blackground_drain = true;
-		}
-		
-		// Drain blackground alpha
-		if (do_blackground_drain)
-		{
-			blackground_alpha -= 0.02;
 		}
 		
 		// Change state once blackground alpha is zero or less
